@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATour's — туры из Москвы онлайн и в офисе</title>
+<meta name="description" content="ATour's — турагентство с опытом более 20 лет. Туры от всех туроператоров, лучшая цена, официальное оформление и ИИ-помощник подбора тура.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="container header__row">
+    <a href="#top" class="logo"><img src="assets/img/logo.webp" alt="ATour's — турагентство" width="150" height="46"></a>
+    <nav class="nav" id="nav">
+      <a href="#ai">ИИ-подбор</a>
+      <a href="#directions">Направления</a>
+      <a href="#author">Авторские туры</a>
+      <a href="#club">Клуб</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__right">
+      <div class="header__phone">
+        <a href="tel:+79835481321">+7 983 548-13-21</a>
+        <span>ежедневно 9:00–21:00</span>
+      </div>
+      <button class="btn btn--red btn--sm" data-open-ai>Подобрать тур</button>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="tag">ATour's · более 20 лет с вами</span>
+        <h1>Туры из Москвы —<br><span>онлайн и в офисе</span></h1>
+        <p class="hero__lead">Сравниваем предложения всех туроператоров и находим лучшую цену. Гарантии на каждом этапе — от подбора до возвращения домой.</p>
+        <ul class="hero__points">
+          <li>Надёжные гарантии</li>
+          <li>Лучшая цена</li>
+          <li>Поддержка до и после поездки</li>
+        </ul>
+      </div>
+
+      <form class="search" id="tour-search" onsubmit="return false">
+        <div class="search__tabs">
+          <button type="button" class="is-active">Туры</button>
+          <button type="button">Отели</button>
+          <button type="button">Авиабилеты</button>
+        </div>
+        <div class="search__grid">
+          <label class="field"><span>Откуда</span>
+            <select><option>Москва</option><option>Барнаул</option><option>Воронеж</option><option>Новосибирск</option><option>Сочи</option></select></label>
+          <label class="field"><span>Куда</span>
+            <select><option>Турция</option><option>Египет</option><option>ОАЭ</option><option>Таиланд</option><option>Мальдивы</option><option>Вьетнам</option><option>Шри-Ланка</option><option>Филиппины</option></select></label>
+          <label class="field"><span>Вылет</span><input type="text" value="с 10 января"></label>
+          <label class="field"><span>Ночей</span>
+            <select><option>6–8 ночей</option><option>9–11 ночей</option><option>12–14 ночей</option></select></label>
+          <label class="field"><span>Туристы</span>
+            <select><option>2 взрослых</option><option>1 взрослый</option><option>2 взрослых + ребёнок</option><option>2 взрослых + 2 детей</option></select></label>
+          <button type="button" class="btn btn--red search__btn">Найти туры</button>
+        </div>
+        <button type="button" class="search__ai" data-open-ai>
+          <span class="ai-dot"></span>
+          <span><b>Не знаете, куда поехать?</b> Расскажите ИИ-помощнику о пожеланиях — он подберёт 3 лучших варианта</span>
+          <span class="search__ai-arrow">→</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ADVANTAGES -->
+  <section class="adv">
+    <div class="container adv__grid">
+      <div class="adv__item"><div class="adv__ico">🔎</div><h3>Все туроператоры</h3><p>Ищем по предложениям всех крупных туроператоров в одном окне</p></div>
+      <div class="adv__item"><div class="adv__ico">₽</div><h3>Лучшая цена</h3><p>Сравниваем предложения и показываем самую выгодную цену</p></div>
+      <div class="adv__item"><div class="adv__ico">🛡</div><h3>Гарантии</h3><p>Официальные договоры и прозрачное оформление каждой поездки</p></div>
+      <div class="adv__item"><div class="adv__ico">★</div><h3>Опыт с 1999 года</h3><p>Работаем в туризме более 20 лет и не исчезаем после оплаты</p></div>
+    </div>
+  </section>
+
+  <!-- AI ASSISTANT -->
+  <section class="ai" id="ai">
+    <div class="container ai__grid">
+      <div class="ai__info">
+        <span class="tag tag--light">Новое · ИИ-помощник</span>
+        <h2>Подбор тура<br>за 1 минуту</h2>
+        <p>Просто расскажите, какой отдых вы хотите — как другу. ИИ-помощник задаст пару уточняющих вопросов, сравнит тысячи предложений туроператоров и покажет 3 лучших варианта с объяснением, почему они вам подходят.</p>
+        <ol class="ai__steps">
+          <li><b>Расскажите о пожеланиях</b><span>Тип отдыха, бюджет, даты, кто едет</span></li>
+          <li><b>ИИ сравнивает предложения</b><span>Цены, отели, отзывы, перелёты и погоду</span></li>
+          <li><b>Менеджер подтверждает</b><span>Проверяет наличие и оформляет официально</span></li>
+        </ol>
+        <p class="ai__note">Это прототип интерфейса: ответы помощника показаны для примера.</p>
+      </div>
+
+      <div class="chat" id="chat-inline">
+        <div class="chat__head">
+          <div class="chat__avatar">AI</div>
+          <div><b>Помощник ATour's</b><span class="chat__status">онлайн · отвечает сразу</span></div>
+          <button class="chat__reset" data-reset title="Начать заново">↺</button>
+        </div>
+        <div class="chat__body" data-body></div>
+        <div class="chat__chips" data-chips></div>
+        <form class="chat__input" data-form>
+          <input type="text" placeholder="Например: море в январе, двое, до 200 тыс." data-input>
+          <button type="submit" aria-label="Отправить">➤</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECTIONS -->
+  <section class="section" id="directions">
+    <div class="container">
+      <div class="section__head">
+        <h2>Популярные направления</h2>
+        <p>Ориентировочные цены за тур на двоих из Москвы, 7 ночей. Точную стоимость покажет поиск или менеджер.</p>
+      </div>
+      <div class="dirs">
+        <a class="dir dir--big" href="#tour-search" style="--img:url(img/turkey.jpg)"><span class="dir__badge">Хит сезона</span><div><h3>Турция</h3><p>от 98 000 ₽</p></div></a>
+        <a class="dir" href="#tour-search" style="--img:url(img/egypt.jpg)"><div><h3>Египет</h3><p>от 86 000 ₽</p></div></a>
+        <a class="dir" href="#tour-search" style="--img:url(img/uae.jpg)"><div><h3>ОАЭ</h3><p>от 112 000 ₽</p></div></a>
+        <a class="dir" href="#tour-search" style="--img:url(img/thailand.jpg)"><div><h3>Таиланд</h3><p>от 154 000 ₽</p></div></a>
+        <a class="dir" href="#tour-search" style="--img:url(img/vietnam.jpg)"><div><h3>Вьетнам</h3><p>от 139 000 ₽</p></div></a>
+        <a class="dir dir--big" href="#tour-search" style="--img:url(img/maldives.jpg)"><span class="dir__badge">Для особого случая</span><div><h3>Мальдивы</h3><p>от 310 000 ₽</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHOR TOURS -->
+  <section class="section section--soft" id="author">
+    <div class="container">
+      <div class="section__head">
+        <h2>Авторские туры</h2>
+        <p>Небольшие группы, уникальные программы и поддержка организатора на всём маршруте.</p>
+      </div>
+      <div class="tours">
+        <article class="tour">
+          <div class="tour__img" style="--img:url(img/philippines.jpg)"><span>11 дней</span></div>
+          <div class="tour__body">
+            <h3>Филиппины: три острова</h3>
+            <p>Бохол, Боракай и Палаван — пляжи, лагуны и снорклинг. Перелёты и трансферы включены.</p>
+            <div class="tour__foot"><b>от 115 000 ₽</b><button class="btn btn--ghost btn--sm" data-open-ai>Подробнее</button></div>
+          </div>
+        </article>
+        <article class="tour">
+          <div class="tour__img" style="--img:url(img/srilanka.jpg)"><span>10 дней</span></div>
+          <div class="tour__body">
+            <h3>Шри-Ланка: чай, храмы и океан</h3>
+            <p>Канди, чайные плантации Нувара-Элии, поезд через горы и отдых на южном побережье.</p>
+            <div class="tour__foot"><b>цена по запросу</b><button class="btn btn--ghost btn--sm" data-open-ai>Подробнее</button></div>
+          </div>
+        </article>
+        <article class="tour">
+          <div class="tour__img" style="--img:url(img/vietnam.jpg)"><span>12 дней</span></div>
+          <div class="tour__body">
+            <h3>Вьетнам с севера на юг</h3>
+            <p>Ханой, бухта Халонг, старинный Хойан и пляжи Фукуока в одном маршруте.</p>
+            <div class="tour__foot"><b>цена по запросу</b><button class="btn btn--ghost btn--sm" data-open-ai>Подробнее</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLUB -->
+  <section class="club" id="club">
+    <div class="container club__grid">
+      <div class="club__img"><img src="assets/img/family.webp" alt="Семья на отдыхе"></div>
+      <div class="club__text">
+        <span class="tag tag--light">TOUR5 PRIVATE CLUB</span>
+        <h2>Клуб путешествий</h2>
+        <p>Вступить можно бесплатно и без покупки тура.</p>
+        <ul class="club__list">
+          <li>Персональные клубные цены</li>
+          <li>«Охота за ценой» — сообщим, когда тур подешевеет</li>
+          <li>История всех ваших поездок</li>
+          <li>Личный менеджер и все заявки в одном кабинете</li>
+        </ul>
+        <a href="#contacts" class="btn btn--red">Вступить в клуб →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="nums">
+    <div class="container nums__grid">
+      <div><b>20+</b><span>лет в туризме</span></div>
+      <div><b>100%</b><span>официальное оформление</span></div>
+      <div><b>24/7</b><span>поддержка в поездке</span></div>
+      <div><b>онлайн<i>+</i>офис</b><span>покупайте как удобно</span></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section__head">
+        <h2>Отзывы туристов</h2>
+        <p>Отзывы с Яндекс Карт.</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>Тур на три острова Филиппин — Бохол, Боракай и другие, 11 дней. Перелёты и трансферы включены, всё прошло отлично. Спасибо!</p>
+          <div class="review__who"><b>Юлия Д.</b><span>Яндекс Карты</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>Благодарю за поездки в Малайзию и на Филиппины. Отдельное спасибо Андранику и Артёму за внимание и помощь.</p>
+          <div class="review__who"><b>Людмила Р.</b><span>Яндекс Карты</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>Спасибо менеджеру Артёму за подобранный тур в Египет!</p>
+          <div class="review__who"><b>Тема Д.</b><span>Яндекс Карты</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="section section--soft" id="contacts">
+    <div class="container contacts">
+      <div class="contacts__info">
+        <h2>Наш офис в Москве</h2>
+        <p class="contacts__addr">Москва, Нижегородская улица, 2</p>
+        <p><a class="contacts__phone" href="tel:+79835481321">+7 983 548-13-21</a><br>ежедневно с 9:00 до 21:00</p>
+        <p class="muted">Также работаем онлайн: подберём и оформим тур удалённо.</p>
+      </div>
+      <form class="lead" id="lead">
+        <h3>Оставьте заявку</h3>
+        <p>Менеджер перезвонит и подберёт тур под ваши пожелания.</p>
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="tel" placeholder="Телефон" required>
+        <textarea rows="3" placeholder="Куда и когда хотите поехать?"></textarea>
+        <button class="btn btn--red" type="submit">Отправить заявку</button>
+        <small>Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</small>
+        <div class="lead__ok" hidden>Спасибо! Это демо-форма — в рабочей версии заявка уйдёт менеджеру.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__row">
+    <div>
+      <img src="assets/img/logo.webp" alt="ATour's" width="120" height="37" class="footer__logo">
+      <p>© 2026 ATour's. Все права защищены.</p>
+    </div>
+    <div class="footer__req">
+      <p>ООО «АТУР»</p>
+      <p>ИНН 2225229548 · ОГРН 1232200010030</p>
+    </div>
+    <div>
+      <a href="tel:+79835481321">+7 983 548-13-21</a>
+      <p>Москва, Нижегородская ул., 2</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating AI button + drawer -->
+<button class="fab" data-open-ai aria-label="ИИ-помощник"><span class="ai-dot"></span>Подобрать тур с ИИ</button>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__backdrop" data-close-ai></div>
+  <div class="drawer__panel">
+    <div class="chat chat--drawer" id="chat-drawer">
+      <div class="chat__head">
+        <div class="chat__avatar">AI</div>
+        <div><b>Помощник ATour's</b><span class="chat__status">онлайн · отвечает сразу</span></div>
+        <button class="chat__reset" data-reset title="Начать заново">↺</button>
+        <button class="chat__close" data-close-ai aria-label="Закрыть">✕</button>
+      </div>
+      <div class="chat__body" data-body></div>
+      <div class="chat__chips" data-chips></div>
+      <form class="chat__input" data-form>
+        <input type="text" placeholder="Напишите пожелания…" data-input>
+        <button type="submit" aria-label="Отправить">➤</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
